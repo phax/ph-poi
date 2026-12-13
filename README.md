@@ -23,6 +23,10 @@ Add the following to your pom.xml to use this artifact, replacing `x.y.z` with t
 
 # News and noteworthy
 
+v7.2.1 - work in progress
+* Requires at least ph-commons 12.9.2
+* Added the new class `com.helger.poi.CPoiVersion` with the constants `BUILD_VERSION` and `BUILD_TIMESTAMP`, read from the build-time generated `ph-poi-version.properties`
+
 v7.2.0 - 2026-10-23
 * Removed OSGI bundling
 * Updated to POI 6.0.0
