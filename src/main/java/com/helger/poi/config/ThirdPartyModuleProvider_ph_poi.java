@@ -37,7 +37,7 @@ public final class ThirdPartyModuleProvider_ph_poi implements IThirdPartyModuleP
                                                               .displayName ("Apache POI")
                                                               .copyrightOwner ("Apache")
                                                               .license (ELicense.APACHE2)
-                                                              .version (new Version (6, 0, 0))
+                                                              .version (new Version (6, 0, 1))
                                                               .webSiteUrl ("https://poi.apache.org/")
                                                               .build ();
 
